@@ -1,4 +1,4 @@
-[readme_talleres_3_y_4_individual.md](https://github.com/user-attachments/files/36190859/readme_talleres_3_y_4_individual.md)
+
 # Sistema de Gestión Café & Aroma
 
 ## 1. Descripción del Sistema
