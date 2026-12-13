@@ -89,3 +89,5 @@ src/
 1. **Requisitos:** Java Development Kit (**JDK 17 o superior**) y **Apache NetBeans IDE**.
 2. **Apertura:** Abrir la carpeta raíz del proyecto desde Apache NetBeans (`File > Open Project`).
 3. **Ejecución:** Compilar y ejecutar la clase principal `proyecto_cafeteria_g12.Proyecto_Cafeteria_G12`.
+4. **Usuario:** empleado .
+5. **Contraseña:** Aroma2026 .
